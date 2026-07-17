@@ -43,11 +43,17 @@ Soy **Ingeniero de Datos** apasionado por transformar datos en soluciones reales
 
 ## 💼 Proyectos Destacados
 
-### 🎓 [Proyecto de Clasificación de Estudiantes](https://github.com/harlysrivasp-png/proyecto-clasificacion)
-Modelo de **Machine Learning** enfocado en predecir la clasificación académica de estudiantes a partir de datos históricos, aplicando técnicas de preprocesamiento, entrenamiento y evaluación de modelos predictivos.
+### 🌱 [Modelos Mentales de Conciencia Ambiental](https://modelomental.streamlit.app)
+Aplicación interactiva que explora **modelos mentales** relacionados con la conciencia ambiental, ayudando a visualizar y comprender patrones de pensamiento en torno a la sostenibilidad.
 
-### 📜 [Proyecto de Certificados en Línea](https://github.com/harlysrivasp-png/Proyecto_Certificados)
+### 🎓 [Predicción de Abandono Escolar](https://abandono-de-estudiantes.streamlit.app)
+Modelo de **Machine Learning** enfocado en predecir el riesgo de abandono escolar a partir de datos históricos de estudiantes, aplicando técnicas de preprocesamiento, entrenamiento y evaluación de modelos predictivos.
+
+### 📜 [Proyecto de Certificados en Línea](https://proyectocertificados.streamlit.app)
 Sistema para la **generación de certificados en línea**, automatizando el proceso de creación y entrega de documentos de manera digital.
+
+### 🔬 [Asistente de Artículos Científicos](https://asistente-articulos-cientificos.streamlit.app)
+Herramienta impulsada por **NLP** que asiste en el análisis, resumen y comprensión de artículos científicos, facilitando la investigación y revisión de literatura académica.
 
 ---
 
@@ -55,8 +61,8 @@ Sistema para la **generación de certificados en línea**, automatizando el proc
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=harlysrivasp-png&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harlysrivasp-png&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=harlysrivasp-png&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=0" alt="GitHub Stats" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harlysrivasp-png&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=0" alt="Top Languages" width="48%" />
 
 <br/>
 
@@ -70,7 +76,7 @@ Sistema para la **generación de certificados en línea**, automatizando el proc
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=harlysrivasp-png&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=harlysrivasp-png&theme=tokyonight&no-frame=true&row=1&column=6&cache_seconds=0" alt="GitHub Trophies" />
 
 </div>
 
