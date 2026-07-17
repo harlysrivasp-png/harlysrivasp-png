@@ -2,7 +2,7 @@
 
 # 👋 ¡Hola, soy Harlys Rivas Perea!
 
-### 🛠️ Ingeniero de Datos
+### 🛠️ Ingeniero de Sistemas
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Ingeniero+de+Datos+%7C+Machine+Learning;Big+Data+%26+Arquitectura+en+la+Nube;NLP+%26+Visualizaci%C3%B3n+de+Datos;Aprendiendo+Ciencia+de+Datos+con+Python+%F0%9F%90%8D" alt="Typing SVG" />
 
@@ -12,7 +12,7 @@
 
 ## 🚀 Sobre mí
 
-Soy **Ingeniero de Datos** apasionado por transformar datos en soluciones reales. Me enfoco en **Machine Learning**, **Big Data**, **arquitectura de datos en la nube**, **NLP** y **visualización de datos**, combinando estas áreas para construir sistemas robustos que van desde la ingesta y procesamiento de datos hasta el despliegue de modelos predictivos.
+Soy **Ingeniero de Sistemas, Magister en Educación TIC-Elearning y PhD en Educación** apasionado por transformar datos en soluciones reales. Me enfoco en **Machine Learning**, **Big Data**, **arquitectura de datos en la nube**, **NLP** y **visualización de datos**, combinando estas áreas para construir sistemas robustos que van desde la ingesta y procesamiento de datos hasta el despliegue de modelos predictivos.
 
 - 🔭 Actualmente trabajando en proyectos de Machine Learning aplicados a la educación.
 - 🌱 Actualmente aprendiendo **Ciencia de Datos con Python**.
